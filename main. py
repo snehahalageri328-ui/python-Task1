@@ -1,0 +1,9 @@
+# Python Task 1 - Git & GitHub Basics
+# Created by: Sneha Halageri
+
+print("Hello, GitHub!")
+print("This is my first Python project on GitHub")
+
+name = input("Enter your name: ")
+print(f"Welcome {name}!")
+print("I have learned git init, add, commit, push")
